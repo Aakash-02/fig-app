@@ -1,10 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App colors from Figma -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="primary">#FEA903</color>
+    <color name="green_button">#86D278</color>
+    <color name="blue_button">#4285F4</color>
+    <color name="yellow_button">#D4D256</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="category_green">#86D278</color>
+    <color name="category_olive">#C8CC6D</color>
+    <color name="category_cyan">#7EDDD3</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_gray">#9E9E9E</color>
+    <color name="text_subtitle">#B0B0B0</color>
+    <color name="input_bg">#F0F0F0</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="icon_green">#86D278</color>
+    <color name="star_filled">#86D278</color>
+    <color name="star_empty">#E0E0E0</color>
+    <color name="red_heart">#FF0000</color>
+    <color name="red_delete">#FF0000</color>
+    <color name="bottom_nav_active">#86D278</color>
+    <color name="bottom_nav_inactive">#9E9E9E</color>
+    <color name="price_blue">#4285F4</color>
+
+    <!-- Legacy colors for Material compatibility -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
 </resources>
